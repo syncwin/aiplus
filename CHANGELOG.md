@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 0.8.1: 2026-11-30
+
+**Added (rule text, no new rules)**
+- Rule 5: questions go in a question box (AskUserQuestion) where the surface has one.
+- Rule 4: never solve a CAPTCHA; ask the user at a sign-in.
+- Rule 11: finish one item before starting the next (no half-built features).
+- Rule 13: user data and hosting stay separate from app code.
+- Rule 14: decisions and approvals go into the project's docs in the same chat; keep small WIP, pending and bugfix items moving in parallel when files do not overlap.
+- Rule 17: a feature ships with its feature doc (what, why, how, Tests) in the same change; branch from the latest origin/main.
+
 ## 0.8.0: 2026-11-23
 
 **Added (rule text, no new rules)**
