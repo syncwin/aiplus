@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 0.9.1: 2026-12-01
+
+**Changed (rule text, no new rules)**
+- Rule 11: never alter an approved, owner-tested feature or existing code the request does not name; regression-check approved behaviours before release.
+
 ## 0.9.0: 2026-12-01
 
 **Changed (rule text, no new rules)**
