@@ -8,7 +8,9 @@ import unittest
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SCRIPT = os.path.join(ROOT, "dev", "scripts", "contract_check.py")
-TABLE = "| item | followed | evidence |\n|---|---|---|\n| fix | yes | tests pass |"
+ROWS = "| item | followed | evidence |\n|---|---|---|\n| fix | yes | tests pass |"
+BLOCK = "| Half-built items | none left, searched |\n| Reused parts | a.py:1 |\n| Independent review | NOT RUN |\n"
+TABLE = BLOCK + ROWS
 
 
 def line(*blocks):
@@ -48,6 +50,18 @@ class T(unittest.TestCase):
 
     def test_passes_with_combined_table(self):
         out, _ = self.run_hook([line(tool("Write"), text(TABLE))])
+        self.assertEqual(out, "")
+
+    def test_blocks_without_evidence_block(self):
+        out, _ = self.run_hook([line(tool("Write"), text(ROWS))])
+        self.assertIn("evidence block", out)
+
+    def test_blocks_on_the_words_only(self):
+        out, _ = self.run_hook([line(tool("Write"), text("## Evidence block\n" + ROWS))])
+        self.assertIn("evidence block", out)
+
+    def test_passes_with_not_needed_line(self):
+        out, _ = self.run_hook([line(tool("Write"), text("Evidence block: not needed, no code changed\n" + ROWS))])
         self.assertEqual(out, "")
 
     def test_no_edits_no_contract(self):

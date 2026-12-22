@@ -25,7 +25,7 @@ Never overwrite. If a file exists, show a diff of the proposed change and ask. T
 | Item | When it earns its place |
 |---|---|
 | `AGENTS.md` (`assets/AGENTS.md`) | Always. Short: overview, commands, style, tests, security, what not to touch |
-| `README.md` (`assets/README.md`) | Always |
+| `README.md` (`assets/README.md`) | Always. If it targets a third-party tool: name the tool, link its official page, say who to ask for help and add a no-affiliation line |
 | `CLAUDE.md` (`assets/CLAUDE.md`) | Claude Code use: line 1 `@AGENTS.md`, then Claude-only notes only |
 | `CHANGELOG.md` (`assets/CHANGELOG.md`) | Anything versioned or shared: Keep a Changelog, SemVer, start 0.0.1 |
 | `docs/features/<feature>.md` (`assets/feature.md`) | Per real feature, not up front: Context, Behaviour, How it works, UI in text, Limits, History |

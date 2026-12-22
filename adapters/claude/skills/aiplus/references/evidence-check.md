@@ -19,6 +19,7 @@ At the end of a turn, load contracts (the AI+ one plus the `contract.yaml` files
 
 - Applies when you used any of the tools Write, Edit, MultiEdit or NotebookEdit this session.
 - Reason: files were changed, so the audit table is required.
+- Requirement: when code changed, the final answer also shows the rows of the evidence block (`factory-workflow.md`), each starting its line with the row name; when only non-code files changed, it has the exact line `Evidence block: not needed, no code changed`.
 - Requirement: the final answer ends with the combined ledger and compliance table, a Markdown table whose header row names `item`, `followed` and `evidence`:
 
 ```

@@ -47,3 +47,4 @@ Root cause: rule 28 (now rule 15) was level "should", and the SessionStart remin
 ## History
 
 - 2026-11-06: added in 0.2.0.
+- 2026-12-22: README lines for third-party tools (0.10.0).

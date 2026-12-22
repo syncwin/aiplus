@@ -7,7 +7,7 @@ A long chat loses its state when it ends or the context fills. Re-explaining cos
 ## Behaviour
 
 - Triggers on `/aiplus:aiplus-handoff`, "write a handoff", "wrap up for a new chat", or a nearly full context.
-- Writes one file: `<outputs root>\<project>\Handoff <YYYY-MM-DD>.md`.
+- Writes one file: `<outputs root>\<project>\<project>-v<semver>-<YYYY-MM-DD>-<HHMM>.md`.
 - Never includes secrets or transcripts; marks unverified facts.
 - Links the previous handoff instead of copying it.
 - Saves progress to memory (or `PROGRESS.md`) with the file path.
@@ -16,13 +16,13 @@ A long chat loses its state when it ends or the context fills. Re-explaining cos
 
 1. Resolve the path: plugin option `outputs_root`, else `<default outputs folder>` (named once by the user), else `docs/handoff/` if that folder is missing.
 2. Collect facts, verify them (`gh` for PRs and branches, file listings), mark the rest `(unverified)`.
-3. Write the sections: Next chat, Who and rules, Decisions, State, Done this session, In progress, Next, Waiting on user, Open questions, Files and links.
+3. Write the sections: Next chat, Who and rules, Decisions, State, Done this session, Stage evidence, In progress, Next, Waiting on user, Open questions, Files and links.
 4. Scan for `github_pat_`, `ghp_`, `sk-`, `Bearer `, `password=`; stop on a hit.
 5. Call `save_progress`, then end with the request ledger.
 
 ## UI in text
 
-The user sees the file path and one line to paste into a new chat, then the ledger table. Setting: "Handoff outputs folder" (`outputs_root`) in the plugin options.
+The user sees the file path and one prompt to paste into a new chat, then the ledger table. Setting: "Handoff outputs folder" (`outputs_root`) in the plugin options.
 
 ## Sources
 
@@ -45,3 +45,4 @@ Resulting changes: Next-chat line includes "verify State"; State records last co
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-11-06 | Added |
+| 0.10.0 | 2026-12-22 | New file name, one-prompt Next chat, stage evidence, stop after writing |
