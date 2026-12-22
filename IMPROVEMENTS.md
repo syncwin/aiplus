@@ -3,6 +3,7 @@
 ## Inbox
 
 ## Done
+- 2026-12-23 - Ask about mockup options before UI work, with a Mockups evidence line - done in 0.10.1 - Owner
 - 2026-12-22 - Enforcement round: cheaper-agent default, evidence block, parallel split, progress reporting, handoff rules - done in 0.10.0 - Owner feedback
 - 2026-11-25 · Research-first for lead and workers, queue every mid-session request, skills evidence in briefs (already in rule 1) · done in 0.9.0 · Owner
 - 2026-11-23 · Session lessons (CI before merge, verify claims, re-sync before merge, secret piping, old-system pending state, QUEUE messages, blocked-action command) · done in 0.8.0 · LifeOS session

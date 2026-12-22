@@ -21,11 +21,12 @@ Every code change carries it.
 | Reused parts | `file:line` of each shared part reused, or the new shared part and its home |
 | Foundations | what this depends on, each one finished and tested, or "none" |
 | Docs | AGENTS.md, PRD and architecture doc read; result checked against them; what was updated |
+| Mockups | UI work: asked, the answer, the chosen option (link or file); else `no UI change` or `fix restores approved look` |
 | QA | each check PASS, FAIL or NOT RUN |
 | Independent review | who reviewed (not the builder), lenses run including lean, verdict |
 
-1. The brief carries the first seven lines, the report all nine. "None" is a valid answer only with where you looked.
-2. A report with a missing or empty line is sent back once, then reported to the user. It is never accepted as done.
+1. The brief carries the first eight lines, the report all ten. "None" is a valid answer only with where you looked.
+2. A brief or report with a missing or empty line is sent back once, then reported to the user. It is never accepted as done.
 3. The reviewer raises an Important finding (blocks the merge) for: a missing line, a duplicate of an existing shared part, logic that already exists elsewhere, or new work started while a half-built item waits.
 4. A self-review or a review done from memory never counts as the independent review. If no separate reviewer is available, write NOT RUN and ask the user before merging.
 5. A decision made during the work is added to the PRD (its decisions or updates log); the PRD is never replaced or rewritten unless the user asks.
