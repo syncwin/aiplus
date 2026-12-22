@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 0.10.1: 2026-12-23
+
+**Changed**
+- Rule 11: ask about mockup options before new or visibly changed UI.
+- Evidence block: new `Mockups` line (briefs carry eight lines, reports ten).
+
 ## 0.10.0: 2026-12-22
 
 **Changed (rule text, no new rules)**
