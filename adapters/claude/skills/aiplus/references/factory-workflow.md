@@ -21,7 +21,7 @@ Every code change carries it.
 | Reused parts | `file:line` of each shared part reused, or the new shared part and its home |
 | Foundations | what this depends on, each one finished and tested, or "none" |
 | Docs | AGENTS.md, PRD and architecture doc read; result checked against them; what was updated |
-| Mockups | UI work: asked, the answer, the chosen option (link or file); else `no UI change` |
+| Mockups | UI work: asked, the answer, the chosen option (link or file); else `no UI change` or `fix restores approved look` |
 | QA | each check PASS, FAIL or NOT RUN |
 | Independent review | who reviewed (not the builder), lenses run including lean, verdict |
 
