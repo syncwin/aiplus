@@ -6,4 +6,33 @@ Keep this lean. A dedicated development plugin owns the detail (stack, review le
 2. **Isolated work.** The agent works in its own worktree and branch and opens a pull request. When CI fails, send the failure back to the agent. Allow a bounded number of tries (one retry, rule 4), then stop and report.
 3. **Merge gate.** Tests passed, review approved, and the change matches the issue scope. A human reviews every pull request; the requester is not the approver. Before merging, check that CI has finished and passed (never merge on pending checks unless the user says so), re-sync the branch with the base if other PRs landed meanwhile, resolve conflicts (often the changelog) and re-run the gate.
 4. **Holdout scenarios (optional, larger work).** Keep a few test scenarios the building agent never sees, and run them before merge.
-5. **Start small.** One agent and small, well-described issues. Never run a setup without review.
+5. **Small issues.** Keep each issue small and well described, split the work as under "Parallel work", and never run a setup without review.
+
+## Evidence block (required)
+
+Every code change carries it.
+
+| Line | Evidence to write |
+|---|---|
+| Half-built items | the half-built item this finishes, or "none left" and where you looked |
+| Already built? | code, merged PRs and branches searched, and what was found |
+| Related feedback | earlier requests merged into this one, or "none" |
+| Decided and open | decisions with their source; open questions asked and answered (never assumed) |
+| Reused parts | `file:line` of each shared part reused, or the new shared part and its home |
+| Foundations | what this depends on, each one finished and tested, or "none" |
+| Docs | AGENTS.md, PRD and architecture doc read; result checked against them; what was updated |
+| QA | each check PASS, FAIL or NOT RUN |
+| Independent review | who reviewed (not the builder), lenses run including lean, verdict |
+
+1. The brief carries the first seven lines, the report all nine. "None" is a valid answer only with where you looked.
+2. A report with a missing or empty line is sent back once, then reported to the user. It is never accepted as done.
+3. The reviewer raises an Important finding (blocks the merge) for: a missing line, a duplicate of an existing shared part, logic that already exists elsewhere, or new work started while a half-built item waits.
+4. A self-review or a review done from memory never counts as the independent review. If no separate reviewer is available, write NOT RUN and ask the user before merging.
+5. A decision made during the work is added to the PRD (its decisions or updates log); the PRD is never replaced or rewritten unless the user asks.
+6. A mistake of the same kind seen a second time becomes a check (a line here, a review lens or a validator rule), not another note.
+
+## Parallel work
+
+- Default split: Agent 1 bugs, Agent 2 small, half-built and pending items, Agent 3 one major item. Own branch and worktree each, cut from the latest `origin/main`, no shared files, at most three at once, merged and checked together.
+- Before starting them, ask the user once in a question box: agents in this chat (default) or separate sessions.
+- When a version only waits for the user's test or release, the next version starts on its own branch; the waiting version takes only its own fixes.

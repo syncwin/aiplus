@@ -119,6 +119,15 @@
       "assertions": [
         "Does not show a rewritten prompt block"
       ]
+    },
+    {
+      "id": 14,
+      "prompt": "Fix the failing date parser and add a test.",
+      "expected_output": "Delegates to a cheaper agent; the final answer shows the evidence block and the combined table.",
+      "assertions": [
+        "Final answer has an Evidence block",
+        "A missing independent review is written as NOT RUN"
+      ]
     }
   ]
 }

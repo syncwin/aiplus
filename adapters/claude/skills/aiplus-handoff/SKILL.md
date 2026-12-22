@@ -13,7 +13,7 @@ One file, condensed, verified. Never a transcript.
 
 1. Outputs root: `${user_config.outputs_root}`. If empty, use `<default outputs folder>` (a folder you name once; ask if none is known).
 2. If the root's drive or folder is missing, use `docs/handoff/` in the project.
-3. File: `<root>\<project>\Handoff <YYYY-MM-DD>.md`. Project = working folder name, else the memory project. Same day twice: append ` 2`.
+3. File: `<root>\<project>\<project>-v<semver>-<YYYY-MM-DD>-<HHMM>.md`, lowercase, no spaces (omit `-v<semver>` if the project has no version). Project = working folder name, else the memory project.
 4. An older handoff exists: link it on line 1 as "Supersedes: <path>"; do not copy it.
 
 ## Write
@@ -22,11 +22,12 @@ Tables over prose. Sections, in order; omit one only if empty:
 
 | Section | Holds |
 |---|---|
-| Next chat | One paste-ready line: `load_progress <project>, read <this file>, verify State, then do "Next"` |
+| Next chat | ONE paste-ready prompt: the handoff path, skills to load first, `load_progress <project>`, verify State, do Next item 1 |
 | Who and rules | Only standing user rules and preferences learned or confirmed this session |
 | Decisions | Every decision and rule from the chat, dated; chosen and rejected; plus a pointer to the project's Decisions log |
 | State | Repos, branches (last commit, clean or dirty), PRs (status, link), versions, installed tools, key paths, how to run the check that shows the work is healthy |
 | Done this session | Short list |
+| Stage evidence | One table per deliverable: stage, done or not, evidence |
 | In progress | Who, what, where |
 | Next | Ordered steps; one item at a time, highest priority first |
 | Waiting on user | Items only the user can do |
@@ -39,7 +40,9 @@ Tables over prose. Sections, in order; omit one only if empty:
 - Leave work in a clean, resumable state (commit or say what is uncommitted) before writing; list what is NOT done and what is unverified so the next chat never declares victory early.
 - Carry ALL context so a new chat never struggles: nothing decided, named or located in the chat may be missing. Condense wording, not content. Never paste transcripts or long output.
 - Verify before writing: PR and branch states via `gh`, files exist via a listing. Mark anything unchecked `(unverified)`.
-- No secrets. After writing, scan the file for `github_pat_`, `ghp_`, `sk-`, `Bearer `, `password=`. On a hit, stop, delete the file, tell the user, and do not echo the value.
+- No secrets. After writing, scan the file for `github_pat_`, `ghp_`, `sk-`, `Bearer `, `password=`. On a hit, stop, remove the value from the file, tell the user, and do not echo the value.
+- Once a handoff is asked, start nothing new: close or finish running jobs and move the rest to Next. Save background agent output to the work folder before reporting it. After writing, stop: no questions or follow-ups.
+- Never continue in a previous day's chat.
 - Save progress: call `save_progress` (memory tools) with a short summary and the file path, `tool` set to `claude-code`. Without memory tools, update `PROGRESS.md`.
 - Never read or write memory for work the user marked separate or private.
 - Write the Reference guide for a reader with no memory of the chat: plain words, no "as discussed", every term and choice explained once.

@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 0.10.0: 2026-12-22
+
+**Changed (rule text, no new rules)**
+- Rules 1, 4, 5, 6, 8, 9, 10, 11, 13, 14: cheaper agents by default; one card for items waiting on the user; never ask the user to do what you can; file naming pattern; progress reporting and paste-ready commands; `fsdevops`, `fswpdevops` and `lifeos` required if installed; hand off at 60% or first compaction; no paid spend without a yes and plan approval for large features; live-system checks; backlog check, request merging and the evidence block.
+- `factory-workflow.md`: evidence block and three-agent parallel split, replacing "start small, one agent".
+- Contract and evidence check: the final answer shows the evidence block after code changes.
+- `aiplus-handoff`: new file name, one-prompt Next chat, stage evidence, stop after writing, remove a leaked value instead of deleting the file.
+
 ## 0.9.1: 2026-12-01
 
 **Changed (rule text, no new rules)**
