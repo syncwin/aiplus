@@ -34,5 +34,7 @@ Every code change carries it.
 ## Parallel work
 
 - Default split: Agent 1 bugs, Agent 2 small, half-built and pending items, Agent 3 one major item. Own branch and worktree each, cut from the latest `origin/main`, no shared files, at most three at once, merged and checked together.
+- Long jobs: before a worker's context fills (about 30 to 40%), it commits, writes a short handoff note (done, next, open, files) and stops; a fresh worker continues from that note while the lead only plans and checks.
+- Stopping: ask a worker to finish or park its current step at a clean point; never end it halfway through a change.
 - Before starting them, ask the user once in a question box: agents in this chat (default) or separate sessions.
 - When a version only waits for the user's test or release, the next version starts on its own branch; the waiting version takes only its own fixes.
