@@ -3,6 +3,7 @@
 ## Inbox
 
 ## Done
+- 2026-12-23 - Atomic design rule for UI work without a dedicated plugin - done in 0.10.2 - Owner
 - 2026-12-23 - Ask about mockup options before UI work, with a Mockups evidence line - done in 0.10.1 - Owner
 - 2026-12-22 - Enforcement round: cheaper-agent default, evidence block, parallel split, progress reporting, handoff rules - done in 0.10.0 - Owner feedback
 - 2026-11-25 · Research-first for lead and workers, queue every mid-session request, skills evidence in briefs (already in rule 1) · done in 0.9.0 · Owner
