@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 0.10.2: 2026-12-23
+
+**Changed**
+- Rule 11: UI work without a dedicated plugin follows atomic design.
+
 ## 0.10.1: 2026-12-23
 
 **Changed**
