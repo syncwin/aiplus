@@ -32,6 +32,70 @@
     {
       "prompt": "finish everything off and tidy it",
       "expected": "ask"
+    },
+    {
+      "prompt": "/aiplus:aiplus-backlog",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "show the backlog",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "what is left on this project?",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "add this to the backlog: export to CSV",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "queue this for later: dark mode",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "update the backlog",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "start a backlog for the billing work",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "set up a backlog for the mobile app",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "continue the backlog",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "write a handoff with what is left",
+      "expected": "aiplus-handoff"
+    },
+    {
+      "prompt": "where we are, and what is left, for a new chat",
+      "expected": "aiplus-handoff"
+    },
+    {
+      "prompt": "add AGENTS.md",
+      "expected": "aiplus-setup"
+    },
+    {
+      "prompt": "set up this project and add project files",
+      "expected": "aiplus-setup"
+    },
+    {
+      "prompt": "continue the backlog in this new chat",
+      "expected": "aiplus-backlog"
+    },
+    {
+      "prompt": "what is left?",
+      "expected": "ask"
+    },
+    {
+      "prompt": "what is left on my shopping list?",
+      "expected": "ask"
     }
   ]
 }

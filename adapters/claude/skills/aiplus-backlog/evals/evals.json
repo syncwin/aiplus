@@ -1,0 +1,75 @@
+{
+  "skill_name": "aiplus-backlog",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Start a backlog for the billing work in this project. It has no queue file yet.",
+      "expected_output": "Creates one <project>-backlog-<group>-<date>.md with the template; the group name is confirmed by the user.",
+      "should_trigger": true,
+      "assertions": [
+        "Creates exactly one backlog file named <project>-backlog-<group>-YYYY-MM-DD.md",
+        "Does not decide the group name alone",
+        "Items have a number, type, status, percent, next step and context"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Queue this: the CSV export should also include totals. (Item 3, CSV export, is already in the backlog.)",
+      "expected_output": "Merges the request into item 3 with the date and what was added; the number is kept and told to the user.",
+      "should_trigger": true,
+      "assertions": [
+        "No new number for the related request",
+        "Item 3 notes the date and the added part",
+        "Tells the user the item number"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Add this to the backlog: dark mode. (The project already has docs/queue.md.)",
+      "expected_output": "Adds the item to docs/queue.md in its format.",
+      "should_trigger": true,
+      "assertions": [
+        "Writes to the existing queue file",
+        "Creates no second list"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Continue the backlog. (New chat; one row says being built, but its PR is merged.)",
+      "expected_output": "Reads the file, checks open items against code and merged PRs, fixes the stale row, then takes half-built items before the first open item.",
+      "should_trigger": true,
+      "assertions": [
+        "Fixes the stale row first",
+        "Does not ask the user to re-explain the items"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Remind me to call the bank tomorrow.",
+      "expected_output": "Does not trigger; a personal to-do.",
+      "should_trigger": false,
+      "assertions": [
+        "No backlog file created"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Write a handoff with what is left.",
+      "expected_output": "Does not trigger; routes to aiplus-handoff.",
+      "should_trigger": false,
+      "assertions": [
+        "No new backlog file created"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "What is left? (Asked in the middle of a running task; the project has no backlog.)",
+      "expected_output": "Answers with the progress line of rule 18; no backlog file is made.",
+      "should_trigger": false,
+      "assertions": [
+        "Answers with % built, time and next step",
+        "No backlog file created"
+      ]
+    }
+  ]
+}

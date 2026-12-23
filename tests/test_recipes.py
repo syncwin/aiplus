@@ -79,6 +79,17 @@ class T(unittest.TestCase):
         for x in ("installed_plugins.json", "80 characters", "skills/*/SKILL.md"):
             self.assertIn(x, t, x)
 
+    def test_backlog_status_words_match_rule_8(self):
+        skill = read(ROOT, "adapters", "claude", "skills", "aiplus-backlog", "SKILL.md")
+        words = re.search(r"\*\*Status\*\* \(rule 8 words\): (.+)\.", skill).group(1).split(", ")
+        self.assertEqual(words, ["not started", "queued", "being built", "in final checks", "merged", "live", "waiting on user", "dropped"])
+        rule8 = re.search(r"(?m)^8\. .*$", read(ROOT, "core", "rules.md")).group(0)
+        for w in ("not started", "queued", "in final checks", "merged", "live", "waiting on"):
+            self.assertIn(w, rule8, w)
+
+    def test_handoff_points_to_backlog(self):
+        self.assertIn("aiplus-backlog", read(ROOT, "adapters", "claude", "skills", "aiplus-handoff", "SKILL.md"))
+
 
 if __name__ == "__main__":
     unittest.main()

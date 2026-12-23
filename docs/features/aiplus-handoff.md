@@ -10,6 +10,8 @@ A long chat loses its state when it ends or the context fills. Re-explaining cos
 - Writes one file: `<outputs root>\<project>\<project>-v<semver>-<YYYY-MM-DD>-<HHMM>.md`.
 - Never includes secrets or transcripts; marks unverified facts.
 - Links the previous handoff instead of copying it.
+- Names the backlog file and next item numbers instead of copying items (`aiplus-backlog`).
+- Where records live in a database, is not finished until file and rows are written and read back; gives the row ids.
 - Saves progress to memory (or `PROGRESS.md`) with the file path.
 
 ## How it works
@@ -46,3 +48,4 @@ Resulting changes: Next-chat line includes "verify State"; State records last co
 |---|---|---|
 | 0.1.0 | 2026-11-06 | Added |
 | 0.10.0 | 2026-12-22 | New file name, one-prompt Next chat, stage evidence, stop after writing |
+| 0.12.0 | 2026-12-24 | Links the backlog; database rows and row ids |
