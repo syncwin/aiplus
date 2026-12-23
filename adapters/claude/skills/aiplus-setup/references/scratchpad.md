@@ -2,7 +2,7 @@
 
 End the task with one scratchpad. Chained stages add rows to it.
 
-When a task ends with the combined report (rule 14), do not print the scratchpad separately: merge its rows into that report, with status and context under evidence, and drop none (`aiplus/references/evidence-check.md`, section 5).
+Merge it into the combined report: `aiplus/references/scratchpad.md`.
 
 Open with the request ledger. One row per request the user made. Include added, declined and deferred ones. Status: done, partly done, in progress, failed, not started, needs you.
 
