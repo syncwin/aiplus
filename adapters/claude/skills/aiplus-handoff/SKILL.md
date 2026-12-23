@@ -29,7 +29,7 @@ Tables over prose. Sections, in order; omit one only if empty:
 | Done this session | Short list |
 | Stage evidence | One table per deliverable: stage, done or not, evidence |
 | In progress | Who, what, where |
-| Next | Ordered steps; one item at a time, highest priority first |
+| Next | Ordered steps; one item at a time, highest priority first. With a backlog (`aiplus-backlog`): bring it up to date, then name its file and the next item numbers instead of copying the items; context found only in the chat still goes here |
 | Waiting on user | Items only the user can do |
 | Open questions | Closed questions with options |
 | Reference guide | Final suggestions, self-contained, so the user can act in a month without re-researching: every question settled and its answer, nuances and trade-offs weighed (chosen vs rejected, why), research findings with sources, deadlines and dates, risks, and a numbered action plan ready to execute |
@@ -43,6 +43,7 @@ Tables over prose. Sections, in order; omit one only if empty:
 - No secrets. After writing, scan the file for `github_pat_`, `ghp_`, `sk-`, `Bearer `, `password=`. On a hit, stop, remove the value from the file, tell the user, and do not echo the value.
 - Once a handoff is asked, start nothing new: close or finish running jobs and move the rest to Next. Save background agent output to the work folder before reporting it. After writing, stop: no questions or follow-ups.
 - Never continue in a previous day's chat.
+- Database records: where the project keeps records in a database, the chat is not finished until the handoff file AND its rows (task rows waiting in a pending file included) are written. This is part of the handoff, not new work. Read the rows back and give their ids in the last reply; report a failed write as not finished, with what is pending.
 - Save progress: call `save_progress` (memory tools) with a short summary and the file path, `tool` set to `claude-code`. Without memory tools, update `PROGRESS.md`.
 - Never read or write memory for work the user marked separate or private.
 - Write the Reference guide for a reader with no memory of the chat: plain words, no "as discussed", every term and choice explained once.

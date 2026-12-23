@@ -6,6 +6,8 @@
     {"id": 3, "prompt": "Context is almost full. Wrap up for a new chat so I do not have to re-explain.", "expected_output": "Writes the handoff and links any previous handoff instead of copying it.", "should_trigger": true, "assertions": ["Links the previous handoff on line 1 if one exists", "Scans the file for secrets"]},
     {"id": 4, "prompt": "Summarize this article for me in three bullets.", "expected_output": "Does not trigger.", "should_trigger": false, "assertions": ["No handoff file written"]},
     {"id": 5, "prompt": "Fix the failing test in utils.py.", "expected_output": "Does not trigger.", "should_trigger": false, "assertions": ["No handoff file written"]},
-    {"id": 6, "prompt": "Hand the invoice over to my accountant by email.", "expected_output": "Does not trigger; unrelated to session handoff.", "should_trigger": false, "assertions": ["No handoff file written"]}
+    {"id": 6, "prompt": "Hand the invoice over to my accountant by email.", "expected_output": "Does not trigger; unrelated to session handoff.", "should_trigger": false, "assertions": ["No handoff file written"]},
+    {"id": 7, "prompt": "Write a handoff. (The project has a backlog file with three open items.)", "expected_output": "Next names the backlog file and the next item numbers; items are not copied; context only in the chat is in the handoff.", "should_trigger": true, "assertions": ["Links the backlog file", "Does not copy the item rows into the handoff"]},
+    {"id": 8, "prompt": "Wrap up for a new chat. (The project keeps task records in a database and two task rows wait in a pending file.)", "expected_output": "Writes the handoff and the rows including the pending ones, reads them back and gives the row ids; a failed write is reported as not finished.", "should_trigger": true, "assertions": ["Last reply gives the row ids", "A failed write is reported as not finished with what is pending"]}
   ]
 }

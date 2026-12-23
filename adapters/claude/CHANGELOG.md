@@ -2,6 +2,19 @@
 
 Newest first.
 
+## [0.12.0] - 2026-12-24
+
+**Added**
+- Skill `aiplus-backlog`: one backlog per project or task group with fixed numbers, type, status, percent, next step and context; an existing queue file, tracker or database is used instead of a second list.
+- `plugin-scan.md`: what to do when a required or named plugin or skill is missing.
+- Test prompts and router cases for the backlog, database rows, late load, missing plugin, allowance check and pushing a file, and two checks in `tests/test_recipes.py`.
+
+**Changed**
+- Rule 14: the project's single queue file is its backlog. Rule 10: the backlog is brought up to date before stopping.
+- Rule 11: before a bulk job on a limited connector, check what is left, warn and name the fallback.
+- `aiplus-handoff`: links the backlog instead of copying items; where records live in a database, the handoff is not finished until the file and rows are written and the row ids given.
+- AI+ loads before the first answer or tool call; a late load is reported.
+
 ## 0.11.0: 2026-12-23
 
 **Added**

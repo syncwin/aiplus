@@ -8,6 +8,7 @@ Replaces `scan.py`. Use it once per session, when a task may fit an installed pl
 - 2. Steps
 - 3. Output
 - 4. Limits
+- 5. Missing plugin or skill
 
 ## 1. What the script did
 
@@ -38,3 +39,12 @@ Use the table to pick the skill that fits, and load it with the Skill tool. For 
 ## 4. Limits
 
 Reading 40 lines instead of 4,000 characters can cut a very long frontmatter; the first sentence is almost always inside it. Skills of plugins that are installed but disabled still appear; check that the Skill tool lists the one you pick.
+
+## 5. Missing plugin or skill
+
+Only for a plugin or skill that the project requires or the user named (rule 9 still holds for everyone else). When it is not in the list:
+
+1. Say so at once.
+2. Check the installed list (section 2).
+3. Suggest enabling or installing it, then a restart or a new chat.
+4. Do not imitate it silently. Ask whether to wait or go on without it; going on, mark its steps NOT RUN.
