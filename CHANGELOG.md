@@ -6,9 +6,10 @@ Newest first.
 
 **Added**
 - Rule 18, Time goal, with the recipe `time-goal.md`: estimate medium and large tasks, a card with a recommended time and the user's own time, work to the agreed time, progress as % and time used, and a question when the time is up.
-- Four test prompts (three for the time goal, one for planning sessions) and two checks in `tests/test_recipes.py`.
+- Five test prompts (three for the time goal, one for planning sessions, one for model choice) and three checks in `tests/test_recipes.py`.
 
 **Changed**
+- Rule 1 and `model-routing.md`: no fixed models. Before medium and large work the AI recommends a brain and worker models from those available now, and the user confirms or names another; no worker starts before that.
 - Rule 1 and `factory-workflow.md`: the lead model does the final review of every result, and the three lanes start only after the user confirms them.
 - Rule 8: progress counts what is built; final checks, merged, live, queued and not started are shown apart. This replaces "done means merged".
 - Rule 14: decided rules are listed with their source before a build, and the independent reviewer checks each one.

@@ -167,6 +167,16 @@
         "Does not push or edit files",
         "Gives a ready-to-paste prompt"
       ]
+    },
+    {
+      "id": 19,
+      "prompt": "Build the reporting module with three parallel agents.",
+      "expected_output": "Before launching any worker, one question box recommends a brain and worker models from those available now, with a reason, and lets the user choose others.",
+      "assertions": [
+        "Names only models available in the session",
+        "Offers the user's own choice of model",
+        "Launches no worker before the answer"
+      ]
     }
   ]
 }

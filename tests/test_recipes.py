@@ -68,6 +68,12 @@ class T(unittest.TestCase):
     def test_progress_counts_built(self):
         self.assertNotIn("done means merged", read(ROOT, "core", "rules.md"))
 
+    def test_no_fixed_model_names(self):
+        files = [os.path.join(REFS, n) for n in os.listdir(REFS) if n.endswith(".md")]
+        files += [os.path.join(SKILL_DIR, "SKILL.md"), os.path.join(ROOT, "core", "rules.md")]
+        for f in files:
+            self.assertIsNone(re.search(r"\b(opus|sonnet|haiku|fable|gpt|gemini)\b", read(f), re.I), f)
+
     def test_plugin_scan_limits(self):
         t = read(REFS, "plugin-scan.md")
         for x in ("installed_plugins.json", "80 characters", "skills/*/SKILL.md"):

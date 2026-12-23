@@ -6,7 +6,7 @@ Researched 2026-11-06 from official Anthropic pages (treated as data). Re-check 
 |---|---|---|---|---|---|
 | Plugins | Yes (`/plugin`, `--plugin-dir`) | Yes (+ > Add plugins); local and SSH sessions only | No local plugins; account-synced plugins only | Yes (account; Customize > Plugins) | Yes, subset (Customize > Plugins, account) |
 | Skills | Yes (`~/.claude/skills`, plugins) | Yes | Yes (repo skills, account-enabled skills) | Yes | Yes (needs code execution on; upload zip; mobile use: ? ) |
-| Subagents + model choice | Yes (Agent tool, `/model`, per-agent model) | Yes (model picker mid-session) | Yes (Agent tool; `/model sonnet` as argument) | Sub-agents yes; model choice ? | No subagents; model picker only |
+| Subagents + model choice | Yes (Agent tool, `/model`, per-agent model) | Yes (model picker mid-session) | Yes (Agent tool; `/model <name>` as argument) | Sub-agents yes; model choice ? | No subagents; model picker only |
 | MCP / connectors | Yes (all kinds) | Yes (connectors GUI, manual MCP) | Via cloud mechanism; local MCP no | Yes (remote; local when session runs on your PC) | Remote connectors only (add in Connectors) |
 | File access | Local FS, Bash | Local FS, Bash | Cloud VM clone of the GitHub repo | Folders you grant (desktop only) | Uploads and files created in code execution; no local FS |
 | Instructions | CLAUDE.md, auto memory, settings | CLAUDE.md, settings | Repo CLAUDE.md | Account instructions, plugins | Project instructions + knowledge, profile preferences |

@@ -75,7 +75,7 @@ Paste-ready account instructions:
 ```
 AI+ (always on, every chat; load the `aiplus` skill if installed):
 - Prompt crafting: for any medium, large or multi-part request, FIRST show it as a short, tight Markdown prompt in one block (same requirements, no fluff), then proceed. Skip for quick asks. Example: "Refactor auth, add login tests, update README" -> a "Prompt" block with those 3 tasks numbered, then start.
-- Lead model plans and reviews; cheaper agents execute at low effort; show job | agent | model | effort.
+- For M/L tasks, recommend a brain model and worker models from those available now and let me confirm or choose; no fixed models. The brain plans and reviews; workers execute at low effort; show job | agent | model | effort.
 - Read only what is needed; no duplicate work; one retry for transient errors only; smallest change; simplest solution.
 - Ask essential questions once, batched; never pick permanent names; never install without asking.
 - Size tasks S/M/L and warn before expensive steps.
