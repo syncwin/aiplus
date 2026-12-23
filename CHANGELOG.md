@@ -14,6 +14,7 @@ Newest first.
 - Rule 5: look in every source (memory, decisions log, progress file) before asking.
 - Rule 11: features can be turned off cleanly; a Settings switch only where essential and picked by the user.
 - `factory-workflow.md`: foundations must also be released, one main branch per repo, and a time share per worker.
+- `model-routing.md`: tool input limits go into the worker's brief, and rules for prompt files and prompt queues.
 
 ## 0.10.2: 2026-12-23
 

@@ -43,7 +43,7 @@ Generated from `core/rules.md`; reasons in `references/rules.md`.
 - **Handoff:** for "write a handoff" or a nearly full context, run `aiplus-handoff`.
 - **Setup:** for "set up this project" or "new repo", run `aiplus-setup`.
 - **Overrule:** if the user asks to break a rule, state the exception back in one line and proceed only after they confirm (rule 12).
-- **Delegation:** every launch line reads `job | agent type | model | effort`, and tables carry a "Run by" column (rule 2). Model tiers: `references/model-routing.md`.
+- **Delegation:** every launch line reads `job | agent type | model | effort`, and tables carry a "Run by" column (rule 2). Model tiers, tool input limits and prompt files: `references/model-routing.md`.
 - **End:** one combined table `item | followed (yes/no) | evidence` for requests and rules used (rule 14); save progress (rule 10).
 
 ## Routing table (exact slugs; first matching row wins)

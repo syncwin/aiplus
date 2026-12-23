@@ -3,7 +3,7 @@
 ## Inbox
 
 ## Done
-- 2026-12-23 - Time goal rule, progress counts built, decided-rules check, few switches, released foundations, one main branch - done in 0.11.0 - Owner
+- 2026-12-23 - Time goal rule, progress counts built, decided-rules check, few switches, released foundations, one main branch, tool input limits in briefs, prompt file habits - done in 0.11.0 - Owner
 - 2026-12-23 - Atomic design rule for UI work without a dedicated plugin - done in 0.10.2 - Owner
 - 2026-12-23 - Ask about mockup options before UI work, with a Mockups evidence line - done in 0.10.1 - Owner
 - 2026-12-22 - Enforcement round: cheaper-agent default, evidence block, parallel split, progress reporting, handoff rules - done in 0.10.0 - Owner feedback
