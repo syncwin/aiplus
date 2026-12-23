@@ -16,7 +16,7 @@ Pick the cheapest tier that does the job. Tiers, not model names: names change, 
 ## Tool calls behind an approval
 
 - Put the tool's own input limits in the worker's brief, so a call is not refused after the user approved it. Example: a Novamira `call_id` has 8 to 64 characters. Read the limit in the tool's schema; do not guess it.
-- Independent writes can run in parallel, since approvals queue per conversation.
+- If a tool queues calls behind one approval, send only independent writes together; they may run in order and stop at the first failure.
 
 ## Prompt files and queues
 

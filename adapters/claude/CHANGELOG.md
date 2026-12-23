@@ -11,6 +11,7 @@ Newest first.
 **Changed**
 - Rule 8: progress counts what is built; final checks, merged, live, queued and not started are shown apart. This replaces "done means merged".
 - Rule 14: decided rules are listed with their source before a build, and the independent reviewer checks each one.
+- Rule 15: after the tight prompt, also wait for the time card answer (rule 18).
 - Rule 5: look in every source (memory, decisions log, progress file) before asking.
 - Rule 11: features can be turned off cleanly; a Settings switch only where essential and picked by the user.
 - `factory-workflow.md`: foundations must also be released, one main branch per repo, and a time share per worker.
