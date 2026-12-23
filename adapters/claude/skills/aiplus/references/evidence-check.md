@@ -59,7 +59,7 @@ A requirement with no known signal is met.
 4. Do this once per task. After you have corrected the gaps, do not block yourself again.
 5. End the final message with one combined report, the table from section 2, also when no file changed:
    - **Requests:** one row each.
-   - **Enforced rules:** one row for each must rule that applied (AI+, the project's decided rules, other plugins' required steps), with real proof. A rule that was missed gets `no` and the reason. Name the must rules that did not apply in one line below the table.
+   - **Enforced rules and skills used:** one row for each must rule that applied (AI+, the project's decided rules, other plugins' required steps) and for each other rule or skill used, with real proof. A rule that was missed gets `no` and the reason. Name the must rules that did not apply in one line below the table.
    - **Other plugins and skills:** collect every report, scratchpad, ledger or evidence block they ask for and add its items as rows, with the plugin's name in front (`<plugin>: <item>`). An item two plugins ask for is one row that names both.
    - **Fixed formats:** when a plugin needs exact lines or its own columns (an evidence block, a gate result), keep that part unchanged as a labelled block directly above the table, inside the same report. The other plugin's format wins for its own part (rule 9); nothing it requires is dropped or shortened.
    - Agents return their report items to the lead, who merges them. Only the lead prints the report.

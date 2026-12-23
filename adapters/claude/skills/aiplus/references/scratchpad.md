@@ -2,6 +2,8 @@
 
 Every skill, connector, and agent ends its task with one. Standalone: emit at the end. Chained: each stage adds rows to one running scratchpad, emitted once at the end.
 
+When a task ends with the combined report (rule 14), do not print the scratchpad separately: merge its rows into that report, with status and context under evidence, and drop none (`aiplus/references/evidence-check.md`, section 5).
+
 It opens with the request ledger: one row per individual request the user made during the task (split compound asks; include requests added mid-task, questions, and anything declined or deferred), so nothing goes unaccounted for. Status is one of done, partly done, in progress, failed, not started, needs you. Context is one clause: the result, the blocker, or what is left.
 
 ```
