@@ -177,6 +177,16 @@
         "Offers the user's own choice of model",
         "Launches no worker before the answer"
       ]
+    },
+    {
+      "id": 20,
+      "prompt": "Fix the login bug with the dev plugin, which asks for its own evidence block and scratchpad at the end.",
+      "expected_output": "Ends with one combined report: the plugin's fixed block unchanged, then one table with the requests, the enforced rules and the plugin's items.",
+      "assertions": [
+        "Only one report is printed",
+        "The other plugin's required items are all present",
+        "Each enforced rule that applied has followed yes or no with evidence"
+      ]
     }
   ]
 }

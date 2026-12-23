@@ -1,4 +1,5 @@
 AI+ is active. Core rules (all 18 in the aiplus skill; the user may overrule one only after explicit confirmation):
+1. Model routing. The brain (lead) and worker models are chosen per task by the AI and the user together, never fixed: before M or L work, see which models are available now, recommend a brain and workers with a short reason, let the user confirm or name another, and launch no worker before that (`references/model-routing.md`, "Model choice").
 2. Transparency. The user must always see which job runs on which model, agent and effort level.
 3. Lean context. Use search, line ranges and excerpts; never read whole files or folders when a slice answers.
 4. One retry. Retry once, only for a clear transient error (timeout, 5xx); otherwise stop and report; never poll or loop; when an item waits on the user, send one card at once with exactly what to do, keep the other items moving, and resume it where it stopped.

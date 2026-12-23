@@ -16,7 +16,7 @@ Pick the cheapest tier that does the job. Tiers, not model names: models change 
 3. **Ask once, in the same question box as the plan and the time card (rule 18).** Recommended set first (brain, workers, one-line reason), then one other real option (cheaper, or stronger), and the user's own choice as free text. For parallel lanes, the same answer confirms the lanes and the model of each.
 4. **Brain is not the current model?** Claude cannot switch the chat's own model. Before work starts, ask the user to pick it in the model picker of a new chat and give the paste-ready prompt (rule 10), or go on with the current model if they prefer.
 5. **Keep the answer for this task only.** An earlier choice may be recommended again, never assumed for new work. Ask again when a chosen model is unavailable or reaches its limit, or the task turns out clearly harder; never swap silently.
-6. No answer possible (unattended run): use your recommendation and say which models ran. Size S work needs no question.
+6. No answer possible (unattended run): use your recommendation and say which models ran. Never start lanes this way; they need the user's yes. Size S work needs no question.
 
 ## Working rules
 
