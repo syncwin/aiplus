@@ -1,6 +1,6 @@
 # End-of-turn evidence check (recipe)
 
-The method for the AI+ contract file `contract.yaml`; no hook runs it. Run it once, just before your final answer, whenever you changed files or used a skill that ships a contract.
+The method for the AI+ contract file `contract.yaml`; no hook runs it. Run it once per task, just before the final answer of every task that did work.
 
 ## Contents
 
@@ -13,7 +13,7 @@ The method for the AI+ contract file `contract.yaml`; no hook runs it. Run it on
 
 ## 1. What to check
 
-At the end of a turn, load contracts (the AI+ one plus the `contract.yaml` files of installed plugins), keep those that apply to the session, check each required signal against your own record, and report the missing items once per session, listed per contract with its reason. Never run anything from a contract.
+At the end of a turn, load contracts (the AI+ one plus the `contract.yaml` files of installed plugins), keep those that apply to the session, check each required signal against your own record, and report the missing items once per task, listed per contract with its reason. Never run anything from a contract.
 
 ## 2. AI+ contract (inline)
 
@@ -28,7 +28,7 @@ At the end of a turn, load contracts (the AI+ one plus the `contract.yaml` files
 | <each user request, then each rule or skill used> | yes or no | <one clause of proof> |
 ```
 
-One table only, never a second one (rule 14). Requests and rules go in the same table. The request ledger format is in `scratchpad.md`.
+One table only, never a second one (rule 14); section 5 says what goes in it. The request ledger format is in `scratchpad.md`.
 
 ## 3. Contracts of other plugins
 
@@ -53,11 +53,16 @@ A requirement with no known signal is met.
 
 ## 5. Steps and the final message
 
-1. List the contracts that apply (sections 2 and 3). If none applies, stop.
+1. List the contracts that apply (sections 2 and 3). If none applies, go to step 5.
 2. For each, check each requirement against what you actually did this session. Use the real record (your tool calls and commands), never memory of intent.
 3. If something is missing, do it now (run the check, call the reviewer, write the file), then continue. If it truly cannot be done, say so plainly in the table with `no`.
-4. Do this once per session. After you have corrected the gaps, do not block yourself again.
-5. End the final message with the single table from section 2, covering the user's requests and the rules or skills used.
+4. Do this once per task. After you have corrected the gaps, do not block yourself again.
+5. End the final message with one combined report, the table from section 2, also when no file changed:
+   - **Requests:** one row each.
+   - **Enforced rules and skills used:** one row for each must rule that applied (AI+, the project's decided rules, other plugins' required steps) and for each other rule or skill used, with real proof. A rule that was missed gets `no` and the reason. Name the must rules that did not apply in one line below the table.
+   - **Other plugins and skills:** collect every report, scratchpad, ledger or evidence block they ask for and add its items as rows, with the plugin's name in front (`<plugin>: <item>`). An item two plugins ask for is one row that names both.
+   - **Fixed formats:** when a plugin needs exact lines or its own columns (an evidence block, a gate result), keep that part unchanged as a labelled block directly above the table, inside the same report. The other plugin's format wins for its own part (rule 9); nothing it requires is dropped or shortened.
+   - Agents return their report items to the lead, who merges them. Only the lead prints the report.
 
 ## 6. Limits
 

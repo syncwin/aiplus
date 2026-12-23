@@ -2,7 +2,7 @@
 
 Why behind each rule in SKILL.md, with its level and enforcement. Generated from core/rules.md by scripts/build_adapters.py. Do not edit here.
 
-1. **Model routing.** a strong model earns its cost on judgment, not mechanical work, and unchecked worker output is a risk. (should, guidance)
+1. **Model routing.** a strong model earns its cost on judgment, not mechanical work, and unchecked worker output is a risk. (must, guidance)
 2. **Transparency.** the user decides on cost and quality only when the routing is visible. (must, guidance)
 3. **Lean context.** every token read is paid for again each turn; cached prefixes and scripts are cheaper. (must, guidance)
 4. **One retry.** repeated failures burn budget without new information, and bot checks and logins are the user's to pass. (must, guidance)
@@ -19,3 +19,4 @@ Why behind each rule in SKILL.md, with its level and enforcement. Generated from
 15. **Lean prompt crafting.** a faithful, tight prompt prevents rework without altering what the user asked, and closed questions cost one quick answer. (must, guidance)
 16. **Surface fit.** a claimed feature the surface lacks misleads; home-folder paths fail on cloud and chat. (must, guidance)
 17. **Research before building.** guesses go stale or insecure, undocumented features rot and stale bases conflict. (should, guidance)
+18. **Time goal.** a time agreed up front sets the scope, and % against the clock shows early whether it will hold. (must, guidance)

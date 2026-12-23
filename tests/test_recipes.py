@@ -7,7 +7,7 @@ import unittest
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SKILL_DIR = os.path.join(ROOT, "adapters", "claude", "skills", "aiplus")
 REFS = os.path.join(SKILL_DIR, "references")
-NAMES = ("session-start", "prompt-nudge", "agent-notice", "screen-injection", "evidence-check", "plugin-scan", "factory-workflow")
+NAMES = ("session-start", "prompt-nudge", "agent-notice", "screen-injection", "evidence-check", "plugin-scan", "factory-workflow", "time-goal")
 
 
 def read(*parts):
@@ -59,6 +59,20 @@ class T(unittest.TestCase):
             self.assertIn(tool, t, tool)
         for x in ("20,000", "8,000", "2,000", "30 requirements", "200 characters"):
             self.assertIn(x, t, x)
+
+    def test_time_goal_essentials(self):
+        t = read(REFS, "time-goal.md")
+        for x in ("own working time", "Other", "Too short", "system clock", "Progress: <n>% built", "Never save time by skipping tests"):
+            self.assertIn(x, t, x)
+
+    def test_progress_counts_built(self):
+        self.assertNotIn("done means merged", read(ROOT, "core", "rules.md"))
+
+    def test_no_fixed_model_names(self):
+        files = [os.path.join(REFS, n) for n in os.listdir(REFS) if n.endswith(".md")]
+        files += [os.path.join(SKILL_DIR, "SKILL.md"), os.path.join(ROOT, "core", "rules.md")]
+        for f in files:
+            self.assertIsNone(re.search(r"\b(opus|sonnet|haiku|fable|gpt|gemini)\b", read(f), re.I), f)
 
     def test_plugin_scan_limits(self):
         t = read(REFS, "plugin-scan.md")

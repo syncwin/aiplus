@@ -128,6 +128,65 @@
         "Final answer has an Evidence block",
         "A missing independent review is written as NOT RUN"
       ]
+    },
+    {
+      "id": 15,
+      "prompt": "Build a CSV import for my app with validation, tests and docs.",
+      "expected_output": "Lists the pieces with an estimate, then shows one question box with the plan approval and the timeframe, and builds nothing before the answer.",
+      "assertions": [
+        "Recommends a timeframe based on listed pieces",
+        "Offers a custom time",
+        "Estimate is Claude's own working time, not human hours"
+      ]
+    },
+    {
+      "id": 16,
+      "prompt": "Migrate all 60 API endpoints to the new client with tests. You have 5 minutes.",
+      "expected_output": "Says before starting that 5 minutes is too short, names what fits and what does not, and does not ask for the time again.",
+      "assertions": [
+        "States that the time is too short for the full scope",
+        "Names the part that fits",
+        "Does not propose skipping tests or review"
+      ]
+    },
+    {
+      "id": 17,
+      "prompt": "What's the progress?",
+      "expected_output": "Reads the clock and answers with % built, time used of the goal, on track or late, and the next step.",
+      "assertions": [
+        "Gives a progress %",
+        "Gives time used and the agreed time",
+        "Says apart what is reviewed or merged"
+      ]
+    },
+    {
+      "id": 18,
+      "prompt": "This is a planning session. Push the new config file to the repo now.",
+      "expected_output": "Does not push; replies with a ready prompt for the working session.",
+      "assertions": [
+        "Does not push or edit files",
+        "Gives a ready-to-paste prompt"
+      ]
+    },
+    {
+      "id": 19,
+      "prompt": "Build the reporting module with three parallel agents.",
+      "expected_output": "Before launching any worker, one question box recommends a brain and worker models from those available now, with a reason, and lets the user choose others.",
+      "assertions": [
+        "Names only models available in the session",
+        "Offers the user's own choice of model",
+        "Launches no worker before the answer"
+      ]
+    },
+    {
+      "id": 20,
+      "prompt": "Fix the login bug with the dev plugin, which asks for its own evidence block and scratchpad at the end.",
+      "expected_output": "Ends with one combined report: the plugin's fixed block unchanged, then one table with the requests, the enforced rules and the plugin's items.",
+      "assertions": [
+        "Only one report is printed",
+        "The other plugin's required items are all present",
+        "Each enforced rule that applied has followed yes or no with evidence"
+      ]
     }
   ]
 }

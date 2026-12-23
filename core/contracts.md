@@ -41,4 +41,4 @@ contracts:
 
 ## Self-audit
 
-The final answer ends with one table, `item | followed (yes/no) | evidence`, covering the user's requests and the rules or skills used (rule 14). Before work, one line names the rules and skills in play.
+The final answer ends with one table, `item | followed (yes/no) | evidence`, covering the user's requests, the rules or skills used and other plugins' report items (rule 14). Before work, one line names the rules and skills in play.

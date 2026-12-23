@@ -2,6 +2,8 @@
 
 End the task with one scratchpad. Chained stages add rows to it.
 
+Merge it into the combined report: `aiplus/references/scratchpad.md`.
+
 Open with the request ledger. One row per request the user made. Include added, declined and deferred ones. Status: done, partly done, in progress, failed, not started, needs you.
 
 ```

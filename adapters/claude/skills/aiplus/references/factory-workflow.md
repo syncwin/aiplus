@@ -17,9 +17,9 @@ Every code change carries it.
 | Half-built items | the half-built item this finishes, or "none left" and where you looked |
 | Already built? | code, merged PRs and branches searched, and what was found |
 | Related feedback | earlier requests merged into this one, or "none" |
-| Decided and open | decisions with their source; open questions asked and answered (never assumed) |
+| Decided and open | each decided rule that applies, with its source (rule 14); open questions asked and answered (never assumed) |
 | Reused parts | `file:line` of each shared part reused, or the new shared part and its home |
-| Foundations | what this depends on, each one finished and tested, or "none" |
+| Foundations | what this depends on, each one finished, tested and released, or "none"; refuse to start while one is not |
 | Docs | AGENTS.md, PRD and architecture doc read; result checked against them; what was updated |
 | Mockups | UI work: asked, the answer, the chosen option (link or file); else `no UI change` or `fix restores approved look` |
 | QA | each check PASS, FAIL or NOT RUN |
@@ -27,15 +27,17 @@ Every code change carries it.
 
 1. The brief carries the first eight lines, the report all ten. "None" is a valid answer only with where you looked.
 2. A brief or report with a missing or empty line is sent back once, then reported to the user. It is never accepted as done.
-3. The reviewer raises an Important finding (blocks the merge) for: a missing line, a duplicate of an existing shared part, logic that already exists elsewhere, or new work started while a half-built item waits.
-4. A self-review or a review done from memory never counts as the independent review. If no separate reviewer is available, write NOT RUN and ask the user before merging.
+3. The reviewer raises an Important finding (blocks the merge) for: a missing line, a decided rule the result breaks, a duplicate of an existing shared part, logic that already exists elsewhere, or new work started while a half-built item waits.
+4. The lead does the final review and counts as the independent reviewer when workers built the change. When the lead built it, a separate agent reviews it before the lead's final look. A self-review or a review done from memory never counts as the independent review. If no separate reviewer is available, write NOT RUN and ask the user before merging.
 5. A decision made during the work is added to the PRD (its decisions or updates log); the PRD is never replaced or rewritten unless the user asks.
 6. A mistake of the same kind seen a second time becomes a check (a line here, a review lens or a validator rule), not another note.
 
 ## Parallel work
 
+- One main branch per repo: every work branch starts from it and returns to it; no second long-lived branch.
+- Timed work: split the agreed time over the workers and name each one's share in its brief (`time-goal.md`).
 - Default split: Agent 1 bugs, Agent 2 small, half-built and pending items, Agent 3 one major item. Own branch and worktree each, cut from the latest `origin/main`, no shared files, at most three at once, merged and checked together.
 - Long jobs: before a worker's context fills (about 30 to 40%), it commits, writes a short handoff note (done, next, open, files) and stops; a fresh worker continues from that note while the lead only plans and checks.
 - Stopping: ask a worker to finish or park its current step at a clean point; never end it halfway through a change.
-- Before starting them, ask the user once in a question box: agents in this chat (default) or separate sessions.
+- Never start lanes without the user's yes. Ask once in a question box, naming each lane's job and model: agents in this chat (default) or separate sessions.
 - When a version only waits for the user's test or release, the next version starts on its own branch; the waiting version takes only its own fixes.

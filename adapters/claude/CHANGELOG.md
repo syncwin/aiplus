@@ -2,6 +2,24 @@
 
 Newest first.
 
+## 0.11.0: 2026-12-23
+
+**Added**
+- Rule 18, Time goal, with the recipe `time-goal.md`: estimate medium and large tasks, a card with a recommended time and the user's own time, work to the agreed time, progress as % and time used, and a question when the time is up.
+- Six test prompts (three for the time goal, one each for planning sessions, model choice and the combined report) and three checks in `tests/test_recipes.py`.
+
+**Changed**
+- Rule 1 is now a must rule, with `model-routing.md`: no fixed models. Before medium and large work the AI recommends a brain and worker models from those available now, and the user confirms or names another; no worker starts before that.
+- Rule 1 and `factory-workflow.md`: the lead model does the final review of every result, and the three lanes start only after the user confirms them.
+- Rule 8: progress counts what is built; final checks, merged, live, queued and not started are shown apart. This replaces "done means merged".
+- Rule 14 and `evidence-check.md`: every task ends with one combined report on requests and enforced rules, with the report items of other plugins merged in and nothing dropped.
+- Rule 14: decided rules are listed with their source before a build, and the independent reviewer checks each one.
+- Rule 15: after the tight prompt, also wait for the time card answer (rule 18).
+- Rule 5: look in every source (memory, decisions log, progress file) before asking.
+- Rule 11: features can be turned off cleanly; a Settings switch only where essential and picked by the user.
+- `factory-workflow.md`: foundations must also be released, one main branch per repo, and a time share per worker.
+- `model-routing.md`: tool input limits go into the worker's brief, and rules for prompt files and prompt queues.
+
 ## 0.10.2: 2026-12-23
 
 **Changed**
