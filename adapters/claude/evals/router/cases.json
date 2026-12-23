@@ -96,6 +96,10 @@
     {
       "prompt": "what is left on my shopping list?",
       "expected": "ask"
+    },
+    {
+      "prompt": "write a handoff so the next chat can continue the backlog",
+      "expected": "aiplus-handoff"
     }
   ]
 }

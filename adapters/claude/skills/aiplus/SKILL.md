@@ -53,9 +53,10 @@ Read top to bottom; a row matches when any trigger phrase appears in the request
 
 | Order | Trigger phrases | Skill | Then |
 |---|---|---|---|
-| 0 | handoff; hand off; hand this off; wrap up; new chat; where we are; context window is full; !continue the backlog | `aiplus-handoff` | (none) |
-| 1 | backlog; what is left on this project; what is left on the project; queue this; !set up this project; !new repo; !agents.md; !claude.md; !project files | `aiplus-backlog` | (none) |
-| 2 | set up; setup; new repo; init; agents.md; claude.md; best-practice project; project files | `aiplus-setup` | (none) |
+| 0 | continue the backlog; !handoff; !hand off; !hand this off; !wrap up | `aiplus-backlog` | (none) |
+| 1 | handoff; hand off; hand this off; wrap up; new chat; where we are; context window is full | `aiplus-handoff` | (none) |
+| 2 | backlog; what is left on this project; what is left on the project; queue this; !set up this project; !new repo; !agents.md; !claude.md; !project files | `aiplus-backlog` | (none) |
+| 3 | set up; setup; new repo; init; agents.md; claude.md; best-practice project; project files | `aiplus-setup` | (none) |
 
 **Tie-break rules** (the row order encodes them): a summary of the current chat for a new chat -> `aiplus-handoff`; the list of open work items -> `aiplus-backlog`; files and repo structure for a project -> `aiplus-setup`; a request that asks for both starts with `aiplus-setup`, then `aiplus-handoff` at the end.
 
