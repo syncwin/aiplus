@@ -18,3 +18,4 @@ rules:
   - {id: 15, title: Lean prompt crafting, level: must, enforce: guidance, was: [28]}
   - {id: 16, title: Surface fit, level: must, enforce: guidance, was: [31, 34]}
   - {id: 17, title: Research before building, level: should, enforce: guidance, was: [33]}
+  - {id: 18, title: Time goal, level: must, enforce: guidance}

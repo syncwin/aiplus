@@ -18,5 +18,5 @@ Any one is enough.
 
 ## Steps
 
-1. When a trigger fires, or the request is medium, large or ambiguous by your own judgment: show the tight rewritten prompt in one short Markdown block (rule 15: same requirements, no fluff, ASCII only, closed questions for real gaps), then proceed at once unless a gap needs a question.
+1. When a trigger fires, or the request is medium, large or ambiguous by your own judgment: show the tight rewritten prompt in one short Markdown block (rule 15: same requirements, no fluff, ASCII only, closed questions for real gaps), then proceed at once unless a gap or the time card (rule 18) needs an answer.
 2. When none fires and the request is simple, say nothing about it and do the work. Deep or reusable prompts go to aiaddon's `aiaddon-prompt` when it is installed.

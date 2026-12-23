@@ -19,3 +19,4 @@ Why behind each rule in SKILL.md, with its level and enforcement. Generated from
 15. **Lean prompt crafting.** a faithful, tight prompt prevents rework without altering what the user asked, and closed questions cost one quick answer. (must, guidance)
 16. **Surface fit.** a claimed feature the surface lacks misleads; home-folder paths fail on cloud and chat. (must, guidance)
 17. **Research before building.** guesses go stale or insecure, undocumented features rot and stale bases conflict. (should, guidance)
+18. **Time goal.** a time agreed up front sets the scope, and % against the clock shows early whether it will hold. (must, guidance)
