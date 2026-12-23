@@ -9,6 +9,7 @@ Newest first.
 - Four test prompts (three for the time goal, one for planning sessions) and two checks in `tests/test_recipes.py`.
 
 **Changed**
+- Rule 1 and `factory-workflow.md`: the lead model does the final review of every result, and the three lanes start only after the user confirms them.
 - Rule 8: progress counts what is built; final checks, merged, live, queued and not started are shown apart. This replaces "done means merged".
 - Rule 14: decided rules are listed with their source before a build, and the independent reviewer checks each one.
 - Rule 15: after the tight prompt, also wait for the time card answer (rule 18).
