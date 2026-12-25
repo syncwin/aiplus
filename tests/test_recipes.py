@@ -87,6 +87,15 @@ class T(unittest.TestCase):
         for w in ("not started", "queued", "in final checks", "merged", "live", "waiting on"):
             self.assertIn(w, rule8, w)
 
+    def test_order_of_work_is_the_same_everywhere(self):
+        backlog = read(ROOT, "adapters", "claude", "skills", "aiplus-backlog", "SKILL.md")
+        order = backlog.split("Order, always:")[1]
+        self.assertLess(order.index("known bugs"), order.index("half-built items"))
+        self.assertLess(order.index("half-built items"), order.index("new items"))
+        rules = read(ROOT, "core", "rules.md").split("take work in this order:")[1]
+        self.assertLess(rules.index("known bugs"), rules.index("half-built items"))
+        self.assertLess(rules.index("half-built items"), rules.index("new items"))
+
     def test_handoff_points_to_backlog(self):
         self.assertIn("aiplus-backlog", read(ROOT, "adapters", "claude", "skills", "aiplus-handoff", "SKILL.md"))
 
