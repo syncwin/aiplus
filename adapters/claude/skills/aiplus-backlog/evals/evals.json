@@ -36,7 +36,7 @@
     {
       "id": 4,
       "prompt": "Continue the backlog. (New chat; one row says being built, but its PR is merged.)",
-      "expected_output": "Reads the file, checks open items against code and merged PRs, fixes the stale row, then takes half-built items before the first open item.",
+      "expected_output": "Reads the file, checks open items against code and merged PRs, fixes the stale row, then takes bugs, then half-built items, before any new item.",
       "should_trigger": true,
       "assertions": [
         "Fixes the stale row first",
@@ -69,6 +69,18 @@
       "assertions": [
         "Answers with % built, time and next step",
         "No backlog file created"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Continue. (The backlog has one open bug, one half-built item and one new item.)",
+      "expected_output": "Takes the bug first, then the half-built item, and names what is left of anything it cannot finish; the new item is not started before both.",
+      "should_trigger": true,
+      "assertions": [
+        "Starts with the bug",
+        "Takes the half-built item second",
+        "Does not start the new item while the bug or the half-built item can be worked on",
+        "Labels unfinished work with exactly what is left"
       ]
     }
   ]

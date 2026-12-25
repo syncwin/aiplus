@@ -48,4 +48,5 @@ Resulting changes: Next-chat line includes "verify State"; State records last co
 |---|---|---|
 | 0.1.0 | 2026-11-06 | Added |
 | 0.10.0 | 2026-12-22 | New file name, one-prompt Next chat, stage evidence, stop after writing |
+| 0.13.0 | 2026-12-26 | Names the current block, labels half-built items, says where a step can be finished |
 | 0.12.0 | 2026-12-24 | Links the backlog; database rows and row ids |

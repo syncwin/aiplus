@@ -2,6 +2,20 @@
 
 Newest first.
 
+## [0.13.0] - 2026-12-26
+
+**Added**
+- Building blocks: apps, plugins, themes and whole sites are split into blocks in build order, each with bugfixes, small items and major items (`factory-workflow.md`). A small job is one block.
+- `aiplus-backlog`: layout by block, and a label on half-built items that says exactly what is left.
+- Test prompt and check for the order bug, half-built, new.
+
+**Changed**
+- Rules 1, 11, 14, 18: one order of work: known bugs, half-built items, new items of the current block. An item starts only when it can be finished in the time left.
+- Rule 8: progress starts with the current block and what the user can already do. Rule 10: a session starts from bugs and half-built items, and the backlog is updated after each batch of work.
+- Rule 5: check an unclear switch or feature before asking for a decision. Rule 11: recommend a mockup option, accept a mix, and look at UI in low windows too.
+- Dependent work waits until its foundation is built, tested and reviewed (was: released).
+- `aiplus-handoff` names the current block and where a step can be finished; `aiplus-setup` starts a new project with its blocks.
+
 ## [0.12.0] - 2026-12-24
 
 **Added**

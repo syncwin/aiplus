@@ -16,7 +16,7 @@ Anyone gets a sound project start. Smallest set of files that earns its place (r
 
 ## 2. Ask once
 
-One batched question round, defaults first, skipping anything detectable: project type, public or private, GitHub repo (yes/no), CI (yes/no), license. Also offer the extras below with a one-line reason each, recommended per stack; default no. Permanent names (repo, project) are never chosen here (rule 8): propose options.
+One batched question round, defaults first, skipping anything detectable: project type, public or private, GitHub repo (yes/no), CI (yes/no), license. Also offer the extras below with a one-line reason each, recommended per stack; default no. For a new app, plugin, theme or whole site, also ask the essential questions until it is clear what the user wants to build. Permanent names (repo, project) are never chosen here (rule 8): propose options.
 
 ## 3. Create only what is missing
 
@@ -37,7 +37,9 @@ Never overwrite. If a file exists, show a diff of the proposed change and ask. T
 | `.mcp.json` | Only servers the project needs: context7 for library docs, Composio for apps. Remote URLs only; never keys; the user connects through `/mcp` |
 | GitHub repo | Only after an explicit yes: `gh repo create`, private by default, never public unasked; never push to main |
 
-A tiny project (script, notes, one-file tool) gets AGENTS.md + README.md only.
+**Building blocks:** a new app, plugin, theme or whole site starts with its blocks (`aiplus/references/factory-workflow.md`, "Building blocks and order of work"). The dedicated development plugin's plan stage writes them into the PRD when one is installed; otherwise propose the blocks here. After the user's yes, start the backlog from them with `aiplus-backlog`.
+
+A tiny project (script, notes, one-file tool) gets AGENTS.md + README.md only and counts as one block.
 
 ## Research first (rule 17)
 

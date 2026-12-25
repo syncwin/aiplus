@@ -13,6 +13,11 @@
 - {{language/format rules, formatter}}
 - Smallest change that works; no unrequested features.
 
+## Order of work
+
+- Known bugs first, then half-built items, then new items of the current building block (`{{PRD or backlog path}}`).
+- Never leave an item half-built: finish it or label exactly what is left.
+
 ## Tests
 
 - {{where tests live, how to run one}}

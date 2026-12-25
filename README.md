@@ -4,7 +4,7 @@ Keeps every Claude session efficient: lead model plans and reviews, cheap subage
 
 **Download:** [aiplus.plugin](https://github.com/syncwin/aiplus/releases/latest/download/aiplus.plugin) (always the latest release)
 
-**Version** 0.12.0 - **Author** SyncWin - **License** MIT
+**Version** 0.13.0 - **Author** SyncWin - **License** MIT
 
 ## Layout
 
@@ -33,7 +33,7 @@ Features that used to be hooks are recipes in `adapters/claude/skills/aiplus/ref
 | Skill | Role |
 |---|---|
 | `aiplus` | Router |
-| `aiplus-backlog` | One backlog per project or task group that a new chat continues from |
+| `aiplus-backlog` | One backlog per project or task group, in building blocks, that a new chat continues from: bugs, half-built, new |
 | `aiplus-handoff` | One condensed handoff file for a new chat |
 | `aiplus-setup` | Best-practice project setup (AGENTS.md, CLAUDE.md, README, CHANGELOG, CI) |
 

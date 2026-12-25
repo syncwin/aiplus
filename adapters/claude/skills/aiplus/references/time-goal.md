@@ -66,7 +66,7 @@ Whenever the user asks for progress, and in every status update of timed work, r
 - % is built pieces divided by all pieces in the agreed scope, weighted by their estimates when sizes differ a lot. Count only finished pieces; never raise % because time has passed.
 - "Built" means the piece is made and its own checks ran. Say apart from it what is reviewed, merged and live.
 - Time waiting for the user is shown apart and does not count as used.
-- For a whole backlog, use the table in rule 8 below that line.
+- For a backlog, use the block line and tables in rule 8 below that line.
 
 ## 6. When the time is up
 

@@ -28,8 +28,8 @@ Tables over prose. Sections, in order; omit one only if empty:
 | State | Repos, branches (last commit, clean or dirty), PRs (status, link), versions, installed tools, key paths, how to run the check that shows the work is healthy |
 | Done this session | Short list |
 | Stage evidence | One table per deliverable: stage, done or not, evidence |
-| In progress | Who, what, where |
-| Next | Ordered steps; one item at a time, highest priority first. With a backlog (`aiplus-backlog`): bring it up to date, then name its file and the next item numbers instead of copying the items; context found only in the chat still goes here |
+| In progress | Who, what, where; each half-built item as **[half-built: exactly what is left; waits on whom or what]** |
+| Next | The current building block, then ordered steps, one item at a time: bugs, half-built items, new items. Say where a step can be finished (cloud, PC, phone) and give the exact, tested commands for what the next chat or the user must do there. With a backlog (`aiplus-backlog`): bring it up to date, then name its file and the next item numbers instead of copying the items; context found only in the chat still goes here |
 | Waiting on user | Items only the user can do |
 | Open questions | Closed questions with options |
 | Reference guide | Final suggestions, self-contained, so the user can act in a month without re-researching: every question settled and its answer, nuances and trade-offs weighed (chosen vs rejected, why), research findings with sources, deadlines and dates, risks, and a numbered action plan ready to execute |
